@@ -1,16 +1,83 @@
-# React + Vite
+# 🌐 Hassan Shahid – Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive portfolio website showcasing my projects, skills, and experience as a Software Engineering student.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+👉 hassanshahid.me
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* Responsive design (mobile, tablet, desktop)
+* Smooth animations using Framer Motion
+* Project showcase section
+* Testimonials section
+* Contact form (EmailJS integration)
+* Dark modern UI with clean layout
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+* React.js
+* Tailwind CSS
+* Framer Motion
+* EmailJS
+* Vercel (Deployment)
+
+---
+
+## 📸 Screenshots
+
+### 🏠 Hero Section
+
+![Hero Section](./screenshots/hero.png)
+
+### 💼 Projects Section
+
+![Projects Section](./screenshots/projects.png)
+
+### ⭐ About Section
+
+![Testimonials Section](./screenshots/about.png)
+
+### 📩 Contact Section
+
+![Contact Section](./screenshots/contact.png)
+
+---
+
+## 📂 Project Structure
+
+src/
+├── components/
+├── assets/
+└── App.jsx
+
+---
+
+## ⚙️ Installation & Setup
+
+```bash
+git clone https://github.com/hassanshahid-dev/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
+
+---
+
+## 📬 Contact Me
+
+* LinkedIn: https://linkedin.com/in/hassan-shahid-dev
+* Email: [chhassanshahid05@gmail.com](mailto:chhassanshahid05@gmail.com)
+
+---
+
+## 💡 Future Improvements
+
+* Add blog section
+* Add CMS for projects
+* Improve performance and SEO
