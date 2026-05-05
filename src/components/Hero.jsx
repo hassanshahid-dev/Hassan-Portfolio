@@ -170,7 +170,7 @@ const handleLinkedIn = () => {
     <span className="relative z-10">View LinkedIn</span>
   </button>
 
-</div>c
+</div>
             </motion.div>
 
             {/* Tech Stack */}
