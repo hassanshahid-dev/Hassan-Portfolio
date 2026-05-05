@@ -85,7 +85,7 @@ const handleLinkedIn = () => {
 
       <Container>
         <div className="
-        relative z-10 flex flex-col lg:flex-row 
+        relative z-10 flex flex-col [@media(min-width:1440px)]:flex-row
         items-center justify-between gap-10 min-h-screen
         pt-28 sm:pt-32 lg:pt-0
         pb-20
