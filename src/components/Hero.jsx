@@ -102,8 +102,8 @@ const handleLinkedIn = () => {
               font-[var(--inter)]
               flex flex-col
               justify-center
-              items-center lg:items-start
-              text-center lg:text-left
+              items-center [@media(min-width:1440px)]:items-start
+              text-center [@media(min-width:1440px)]:text-left
               gap-8
             "
           >
@@ -121,7 +121,7 @@ const handleLinkedIn = () => {
 
             <motion.div
               variants={fadeUp}
-              className="flex flex-col gap-4 items-center lg:items-start"
+              className="flex flex-col gap-4 items-center [@media(min-width:1440px)]:items-start"
             >
               <p className="text-sm sm:text-base md:text-lg text-[rgb(var(--color-p-text))] max-w-xl">
                 I design and build Scalable systems and save your time with automations.
@@ -176,7 +176,7 @@ const handleLinkedIn = () => {
             {/* Tech Stack */}
             <motion.div
               variants={fadeUp}
-              className="mt-6 flex flex-col gap-3 w-full items-center lg:items-start"
+              className="mt-6 flex flex-col gap-3 w-full items-center [@media(min-width:1440px)]:items-start"
             >
               <p className="text-sm sm:text-base text-[rgb(var(--color-p-text))]">
                 Tools and Technologies
